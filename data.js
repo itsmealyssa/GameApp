@@ -7,7 +7,7 @@ export const statusOptions = [
   'Played',
   'Completed',
 ];
-
+// Available game stores that users can assign to their games.
 export const storeOptions = [
   { id: 'steam', name: 'Steam' },
   { id: 'epic', name: 'Epic Games' },
@@ -28,6 +28,7 @@ const sampleGames = [
   { id: '4', title: 'Apex Legends', imageAsset: 'apexlegends' },
 ];
 
+// Check if a game matches one of the original sample records.
 function isExampleGame(game) {
   return sampleGames.some(
     (sample) =>
@@ -36,7 +37,7 @@ function isExampleGame(game) {
       game.imageAsset === sample.imageAsset
   );
 }
-
+// Generate a unique ID for each newly added game.
 export function createGameId() {
   return `game-${Date.now()}-${Math.random()
     .toString(36)
