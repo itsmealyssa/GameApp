@@ -1,4 +1,4 @@
-
+// Import AsyncStorage to save and retrieve game data locally.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { initialGames, normalizeGames } from './data';
 
@@ -27,7 +27,7 @@ export async function loadGames() {
 
     return games;
   }
-
+// If only old saved data exists, migrate it to the new storage key.
   if (legacyValue !== null) {
     const games = parseCollection(legacyValue);
 
@@ -49,7 +49,7 @@ function parseCollection(storedValue) {
   } catch {
     throw new Error('Saved game data could not be read.');
   }
-
+// Support both the old array format and the current object format.
   const games = Array.isArray(parsed)
     ? parsed
     : parsed?.games;
@@ -62,11 +62,12 @@ function parseCollection(storedValue) {
 }
 
 export async function saveGames(games) {
-  const collection = {
+    // Prepare the collection with its version number and cleaned game data.
+  const collection = {     
     version: STORAGE_VERSION,
     games: normalizeGames(games),
   };
-
+// Convert the collection into JSON and save it in AsyncStorage.
   await AsyncStorage.setItem(
     COLLECTION_STORAGE_KEY,
     JSON.stringify(collection)
@@ -74,6 +75,7 @@ export async function saveGames(games) {
 }
 
 export async function clearSavedGames() {
+    // Remove both current and legacy game data from local storage.
   await AsyncStorage.multiRemove([
     COLLECTION_STORAGE_KEY,
     LEGACY_STORAGE_KEY,
