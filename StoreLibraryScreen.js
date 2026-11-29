@@ -7,10 +7,12 @@ import {
   View,
 } from 'react-native';
 
+// Import shared styles, store name function, and game cover component.
 import { styles } from './globalStyles';
 import { getStoreName } from './data';
 import GameCover from './GameCover';
 
+// Main component for displaying games from a selected store.
 export default function StoreLibraryScreen({
   route,
   navigation,
