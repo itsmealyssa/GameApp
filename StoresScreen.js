@@ -1,4 +1,4 @@
-
+// Import React and useState for managing component data and states.
 import React, { useState } from 'react';
 import {
   ActivityIndicator,
@@ -11,18 +11,22 @@ import {
   View,
 } from 'react-native';
 
+// Import shared styles and store counting function.
 import { styles } from './globalStyles';
 import { getStoreCounts } from './data';
 
+// API endpoint used to retrieve games from a Steam account.
 const STEAM_API_URL =
   'https://gamevault-steam-api.gamevault-steam-api-kenen.workers.dev/steam/games';
 
+// Store information used for Steam navigation and identification.
 const steamStore = {
   id: 'steam',
   name: 'Steam',
   url: 'https://store.steampowered.com/',
 };
 
+// Main component for managing and importing Steam games.
 export default function StoresScreen({
   navigation,
   games = [],
@@ -49,7 +53,8 @@ export default function StoresScreen({
       );
     }
   };
-
+  
+  // Navigate to the library of the selected game store.
   const openStoreLibrary = () => {
     navigation.navigate('StoreLibrary', {
       storeId: steamStore.id,
