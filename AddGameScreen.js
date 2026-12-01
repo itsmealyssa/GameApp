@@ -54,7 +54,7 @@ export default function AddGameScreen({
     source: sourceGame.source || (isImporting ? 'rawg' : undefined),
   };
 
-  // BLOCK MANUAL GAME CREATION
+  // ine ngadi na block manual game creation
   if (!isEditing && !isImporting) {
     return (
       <View style={styles.container}>
