@@ -17,7 +17,9 @@ import {
   getStatusColor,
   getStoreName,
 } from './data';
-
+//ine ddi iya ig import an data tikang sa GameCover which receive game ID from navigation
+// pag search sa games array para sa uyag gamit an game ID
+// else if dire makita then mag send message na game not found
 import GameCover from './GameCover';
 
 export default function DetailsScreen({
