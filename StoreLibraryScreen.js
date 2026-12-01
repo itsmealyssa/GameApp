@@ -7,7 +7,7 @@ import {
   View,
 } from 'react-native';
 
-// Import shared styles, store name function, and game cover component.
+// ngadi asya ine an pag Import shared styles, store name function, and game cover component.
 import { styles } from './globalStyles';
 import { getStoreName } from './data';
 import GameCover from './GameCover';
