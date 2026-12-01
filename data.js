@@ -164,7 +164,7 @@ export function calculateTotalHours(gamesList) {
     0
   );
 }
-
+//ngadi an sa user about sa iya Game Status like kun pera na siya ka oras nag uyag etc.
 export function getCollectionStats(games = []) {
   const safeGames = normalizeGames(games);
 
