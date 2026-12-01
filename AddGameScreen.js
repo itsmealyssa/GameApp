@@ -341,7 +341,7 @@ export default function AddGameScreen({
         }}
         keyboardType="decimal-pad"
       />
-
+//ngadi naman an sa screen kun diin ka pwedi mag hatag rating sa usa na uyag
       {/* RATING */}
       <Text style={styles.label}>Your Rating</Text>
 
