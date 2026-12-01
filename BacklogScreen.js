@@ -10,7 +10,7 @@ import {
 import { styles } from './globalStyles';
 import { getStatusColor, getStars } from './data';
 import GameCover from './GameCover';
-
+GameCover'; // You can later add logic to handle empty backlog or multiply items if needed
 export default function BacklogScreen({ navigation, games }) {
   const backlogGames = games.filter(
     (game) => game.status === 'Backlog'
