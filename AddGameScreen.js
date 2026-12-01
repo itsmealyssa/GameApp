@@ -22,6 +22,7 @@ export default function AddGameScreen({
   //route → contains data passed from another screen
   route,
   navigation,
+  //games → list of all games (defaults to an empty array if none provided)
   games = [],
   onSaveGame,
 }) {
