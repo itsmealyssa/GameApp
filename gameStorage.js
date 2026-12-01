@@ -1,4 +1,4 @@
-// Import AsyncStorage to save and retrieve game data locally.
+// ngadi naman an pag Import AsyncStorage to save and retrieve game data locally.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { initialGames, normalizeGames } from './data';
 
