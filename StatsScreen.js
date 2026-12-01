@@ -3,7 +3,7 @@ import React from 'react';
 import { Text, View } from 'react-native';
 import { getCollectionStats } from './data';
 import { styles } from './globalStyles';
-
+//Ngadi naman an overall about sa user
 export default function StatsScreen({ games }) {
   const stats = getCollectionStats(games);
 
