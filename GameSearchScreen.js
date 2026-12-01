@@ -12,7 +12,7 @@ import {
 import { searchCatalogGames } from './gameCatalog';
 import { styles } from './globalStyles';
 import GameCover from './GameCover';
-
+// ngadi an sa Search bar na makikita sa screen kun diin ka pwedi mag search san usa na uyag
 export default function GameSearchScreen({ navigation }) {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState([]);
