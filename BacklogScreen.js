@@ -10,7 +10,8 @@ import {
 import { styles } from './globalStyles';
 import { getStatusColor, getStars } from './data';
 import GameCover from './GameCover';
-GameCover'; // You can later add logic to handle empty backlog or multiply items if needed
+GameCover';
+  // You can later add logic to handle empty backlog or multiply items if needed
 export default function BacklogScreen({ navigation, games }) {
   const backlogGames = games.filter(
     (game) => game.status === 'Backlog'
@@ -72,7 +73,7 @@ export default function BacklogScreen({ navigation, games }) {
       <Text style={styles.subText}>
         {backlogGames.length} games waiting to be played
       </Text>
-
+//ngadi naman an reason kun kay nano empty an backlog
       {backlogGames.length === 0 ? (
         <Text style={styles.emptyText}>
           No backlog games here yet.
