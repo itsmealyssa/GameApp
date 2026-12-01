@@ -90,7 +90,7 @@ export default function AddGameScreen({
     );
   }
 
-  // GAME NOT FOUND
+  // ine ngadi an sa pag edit if wara ngani an uyag then mag message na GAME NOT FOUND
   if (isEditing && !existingGame) {
     return (
       <View style={styles.container}>
