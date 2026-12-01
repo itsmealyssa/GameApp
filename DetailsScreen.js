@@ -55,7 +55,7 @@ export default function DetailsScreen({
     if (isSteamImport) return;
     onUpdateGame(gameId, { status });
   };
-
+//This is a safety check that prevents your app from crashing when the delete function is missing.
   const removeGame = () => {
     const confirmRemoval = () => {
       if (typeof onRemoveGame !== 'function') {
