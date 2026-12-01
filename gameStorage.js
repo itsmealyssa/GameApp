@@ -27,7 +27,7 @@ export async function loadGames() {
 
     return games;
   }
-// If only old saved data exists, migrate it to the new storage key.
+// ddi if only old saved data exists, migrate it to the new storage key.
   if (legacyValue !== null) {
     const games = parseCollection(legacyValue);
 
