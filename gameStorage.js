@@ -40,7 +40,7 @@ export async function loadGames() {
 
   return initialGames;
 }
-
+//ddi an sa pag stored san value or sa data san game if may ada if wara then Saved game data could not be read.
 function parseCollection(storedValue) {
   let parsed;
 
