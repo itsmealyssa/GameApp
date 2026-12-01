@@ -12,7 +12,7 @@ import { styles } from './globalStyles';
 import { getStoreName } from './data';
 import GameCover from './GameCover';
 
-// Main component for displaying games from a selected store.
+// Ngani naman asya an sa Main component for displaying games from a selected store.
 export default function StoreLibraryScreen({
   route,
   navigation,
