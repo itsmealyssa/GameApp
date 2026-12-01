@@ -17,7 +17,12 @@ import {
 } from './data';
 // ngadi naman iya ig import an datat tikang sa GameCover
 import GameCover from './GameCover';
-
+//Gets data passed to the Add Game screen.
+// pag determines whether an user is mag add game editing game ngansan importing dame
+//finds the existing game if editing
+//Uses that game's data to pre-fill the form.
+//Creates React state variables (title, platform, status, etc.) so the user can edit them.
+//Builds a previewGame object so the app can show what the game card will look like before saving.
 export default function AddGameScreen({
   //route → contains data passed from another screen
   route,
