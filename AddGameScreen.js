@@ -19,6 +19,7 @@ import {
 import GameCover from './GameCover';
 
 export default function AddGameScreen({
+  //route → contains data passed from another screen
   route,
   navigation,
   games = [],
