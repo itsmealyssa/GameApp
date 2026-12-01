@@ -15,7 +15,7 @@ import {
   statusOptions,
   storeOptions,
 } from './data';
-
+// ngadi naman iya ig import an datat tikang sa GameCover
 import GameCover from './GameCover';
 
 export default function AddGameScreen({
