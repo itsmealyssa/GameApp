@@ -363,7 +363,7 @@ export default function AddGameScreen({
       <Text style={styles.subText}>
         {rating === 0 ? 'Not rated yet' : `${rating} out of 5 stars`}
       </Text>
-
+// Ngadi naman an pag save san uyag which is an button sa pag click to save san game
       {/* SAVE */}
       <TouchableOpacity
         accessibilityRole="button"
